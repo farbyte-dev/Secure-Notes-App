@@ -1,0 +1,27 @@
+  body {
+    font-family: Arial;
+    text-align: center;
+    background: #111;
+    color: white;
+    padding: 30px;
+  }
+
+  input, button {
+    padding: 10px;
+    margin: 5px;
+  }
+
+  #notes {
+    margin-top: 20px;
+  }
+
+  .note {
+    background: #333;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+  }
+
+  button {
+    cursor: pointer;
+  }
