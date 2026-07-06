@@ -1,8 +1,8 @@
-// 🔥 CLOSURE START
+
 const SecureNotes = (function () {
 
-  let password = "1234";   // 🔐 private
-  let notes = [];          // 🔐 private
+  let password = "1234";   
+  let notes = [];          
 
   function checkPassword(input) {
     return input === password;
@@ -19,7 +19,6 @@ const SecureNotes = (function () {
   function getNotes() {
     return notes;
   }
-  // only expose controlled methods
   return {
     checkPassword,
     add,
@@ -27,10 +26,8 @@ const SecureNotes = (function () {
     getNotes
   };
 })(); 
-// 🔥 CLOSURE END
 
 
-// ===== UI LOGIC =====
 
 function unlock() {
   let input = document.getElementById("password").value;
